@@ -6397,5 +6397,14 @@
     "difficulty": "medium",
     "screenshot": "target-1-comparison.png",
     "has_image": true
+  },
+  {
+    "date": "2026-11-24",
+    "target": 328,
+    "css": "\u0026{background:#0D1335;p{position:fixed;margin:72 182;padding:20 10;border-block:solid 53q#FBFAE2;+*{rotate:calc((sibling-index() + 3)*45deg",
+    "bytes": 138,
+    "difficulty": "medium",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
   }
 ]

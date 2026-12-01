@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-30",
-  "target": 334,
-  "css": "\u0026{background:#0B1E41;border-block:5vw solid;color:8D3F63;margin:74 85 73;p{+p{scale:-1}margin:17 15-19;height:40;border-inline:87px solid;clip-path:circle(100%at 50%336%",
-  "bytes": 169,
+  "date": "2026-12-01",
+  "target": 335,
+  "css": "*{border:solid;color:B0BFDA;background:#DCD281;border-width:var(--t,50 100);*{margin:0 60 0 0;color:323A6F;--t:40 40 0 0",
+  "bytes": 120,
   "difficulty": "medium",
   "screenshot": "target-1-comparison.png",
   "has_image": true

@@ -6487,5 +6487,14 @@
     "difficulty": "medium",
     "screenshot": "target-1-comparison.png",
     "has_image": true
+  },
+  {
+    "date": "2026-12-07",
+    "target": 341,
+    "css": "*{background:#ed6a9d;margin:-51%15%5.9;p{border:dotted;border-color:605ba5#0000;zoom:20",
+    "bytes": 87,
+    "difficulty": "hard",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
   }
 ]

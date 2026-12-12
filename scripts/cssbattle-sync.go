@@ -9,6 +9,7 @@ import (
     "os"
     "path/filepath"
     "regexp"
+    "sort"
     "strconv"
     "strings"
     "time"
@@ -79,7 +80,6 @@ func syncSolutions(ctx context.Context, client *github.Client) error {
     }
 
     var allSolutions []DailySolution
-    monthlyGroups := make(map[string][]DailySolution)
 
     fmt.Printf("Found %d items in daily-targets directory\n", len(directoryContent))
 
@@ -101,14 +101,22 @@ func syncSolutions(ctx context.Context, client *github.Client) error {
 
             if solution != nil {
                 allSolutions = append(allSolutions, *solution)
-                month := date[:7] // Extract YYYY-MM
-                monthlyGroups[month] = append(monthlyGroups[month], *solution)
                 fmt.Printf("✅ Processed %s: %d bytes\n", date, solution.Bytes)
             }
         }
     }
 
     fmt.Printf("Total solutions processed: %d\n", len(allSolutions))
+
+    sort.Slice(allSolutions, func(i, j int) bool {
+        return allSolutions[i].Date < allSolutions[j].Date
+    })
+
+    monthlyGroups := make(map[string][]DailySolution)
+    for _, solution := range allSolutions {
+        month := solution.Date[:7]
+        monthlyGroups[month] = append(monthlyGroups[month], solution)
+    }
 
     // 3. Generate monthly content files
     if err := generateMonthlyContent(monthlyGroups); err != nil {

@@ -12,7 +12,8 @@ const sortedMonths = monthlyBattles.sort((a, b) =>
 
 // Helper function for date formatting
 function formatDate(dateString) {
-  return new Date(dateString).toLocaleDateString('en-US', { 
+  return new Date(dateString + 'T00:00:00Z').toLocaleDateString('en-US', { 
+    timeZone: 'UTC',
     weekday: 'long', 
     year: 'numeric', 
     month: 'long', 
@@ -133,7 +134,7 @@ function formatDate(dateString) {
       html += '<div>';
       html += '<h3 class="text-xl font-bold mb-2">Daily Target #' + latestSolution.target + '</h3>';
       html += '<div class="flex flex-wrap gap-4 text-sm">';
-      html += '<span class="text-smoke-300">' + new Date(latestSolution.date).toLocaleDateString() + '</span>';
+      html += '<span class="text-smoke-300">' + new Date(latestSolution.date + 'T00:00:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' }) + '</span>';
       html += '<span class="px-2 py-1 bg-emerald-600 text-white rounded">' + latestSolution.bytes + ' bytes</span>';
       html += '<span class="px-2 py-1 bg-smoke-700 text-smoke-100 rounded capitalize">' + latestSolution.difficulty + '</span>';
       html += '</div>';

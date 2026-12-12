@@ -6514,5 +6514,14 @@
     "difficulty": "easy",
     "screenshot": "target-1-comparison.png",
     "has_image": true
+  },
+  {
+    "date": "2026-12-11",
+    "target": 345,
+    "css": "\u0026{outline:9in solid#1D2C3F}*{rotate:45deg;margin:90 140;background:#E3516E;*{margin:-90 50;background:#F5D6B4",
+    "bytes": 109,
+    "difficulty": "medium",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
   }
 ]

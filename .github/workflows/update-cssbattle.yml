@@ -15,22 +15,19 @@ jobs:
       with:
         token: ${{ secrets.GITHUB_TOKEN }}
         
+    - name: Checkout CSS Battle solutions data
+      uses: actions/checkout@v4
+      with:
+        repository: dcotelessa/cssbattle-solutions
+        token: ${{ secrets.GITHUB_TOKEN }}
+        path: solutions-repo
+        
     - name: Setup Go
       uses: actions/setup-go@v4
       with:
         go-version: '1.21'
-        cache-dependency-path: scripts/go.sum 
 
-    - name: Install Go dependencies
-      run: |
-        cd scripts
-        go mod download
-        
     - name: Run CSS Battle sync
-      env:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        GITHUB_OWNER: dcotelessa
-        GITHUB_REPO: cssbattle-solutions
       run: |
         cd scripts
         go run cssbattle-sync.go

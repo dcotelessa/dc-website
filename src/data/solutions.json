@@ -6415,5 +6415,131 @@
     "difficulty": "medium",
     "screenshot": "target-1-comparison.png",
     "has_image": true
+  },
+  {
+    "date": "2026-11-29",
+    "target": 333,
+    "css": "*{margin:75 125;background:#222730;color:B1B34C;rotate:45deg;border-radius:2in var(--t,2in 0);box-shadow:inset 0 2in;*{margin:55;box-shadow:0-15ch,0 15ch;--t:",
+    "bytes": 158,
+    "difficulty": "medium",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
+  },
+  {
+    "date": "2026-11-30",
+    "target": 334,
+    "css": "\u0026{background:#0B1E41;border-block:5vw solid;color:8D3F63;margin:74 85 73;p{+p{scale:-1}margin:17 15-19;height:40;border-inline:87px solid;clip-path:circle(100%at 50%336%",
+    "bytes": 169,
+    "difficulty": "medium",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
+  },
+  {
+    "date": "2026-12-01",
+    "target": 335,
+    "css": "*{border:solid;color:B0BFDA;background:#DCD281;border-width:var(--t,50 100);*{margin:0 60 0 0;color:323A6F;--t:40 40 0 0",
+    "bytes": 120,
+    "difficulty": "medium",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
+  },
+  {
+    "date": "2026-12-02",
+    "target": 336,
+    "css": "*{background:image(#FCFCFC)0%36%/1%50vw space#823D3D;border-inline:solid 75pt#C9B37B;*{margin:90-40 50",
+    "bytes": 102,
+    "difficulty": "medium",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
+  },
+  {
+    "date": "2026-12-03",
+    "target": 337,
+    "css": "\u0026{border:11q solid#DB5EAD}*{margin:55 105;background:#492FB0;border-radius:0 0 0 50vh/0 0 0 50vh;corner-shape:notch;*{margin:0 0 10 10;background:#fff",
+    "bytes": 150,
+    "difficulty": "medium",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
+  },
+  {
+    "date": "2026-12-04",
+    "target": 338,
+    "css": "\u0026{*{margin:35 185;background:#C46161;border-block:5ch solid#DFDCA3}background:radial-gradient(1q,#C46161 5ch,#DFDCA3 0 90q,#474141 0 115px,#DFDCA3",
+    "bytes": 146,
+    "difficulty": "medium",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
+  },
+  {
+    "date": "2026-12-05",
+    "target": 339,
+    "css": "*{background:image(#3a2568)0/3px 2px space#9d92c8;*{zoom:50;margin:.2;border-image:image(#9d92c8)4/.8px",
+    "bytes": 103,
+    "difficulty": "medium",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
+  },
+  {
+    "date": "2026-12-06",
+    "target": 340,
+    "css": "*{margin:60;background:#394257;color:668884;border-inline:5ch solid;*{margin:100 20 0;padding:0 20;background:content-box#668884;color:EED9D9",
+    "bytes": 141,
+    "difficulty": "medium",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
+  },
+  {
+    "date": "2026-12-07",
+    "target": 341,
+    "css": "*{background:#ed6a9d;margin:-51%15%5.9;p{border:dotted;border-color:605ba5#0000;zoom:20",
+    "bytes": 87,
+    "difficulty": "hard",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
+  },
+  {
+    "date": "2026-12-09",
+    "target": 343,
+    "css": "\u0026{background:radial-gradient(1Q,#e38f66 115px,#62306d 0);p{margin:135 177-315;width:80;height:80;border-radius:30px;background:conic-gradient(at 30px 30px,#e38f66 75%,#0000 0)0 0/50px 50px,repeating-conic-gradient(#f7ec7d 0 25%,#aa445f 0 50%);+p{clip-path:rect(var(--t,50%100%100%0));+p{margin:335 77-515;--t:0%100%100%50%;+p{--t:50%100%100%50%",
+    "bytes": 344,
+    "difficulty": "easy",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
+  },
+  {
+    "date": "2026-12-10",
+    "target": 344,
+    "css": "\u0026{margin:0 150 180 220;--t:#0000 53q,#469DBA 0 5pc,#0000;box-shadow:inset 0 9in#469DBA,-74q 45vw#469DBA;background:radial-gradient(1q at 230px 0,var(--t))0 45vw fixed,radial-gradient(1q at 180q 100%,var(--t))0-45vw#FADE8B fixed",
+    "bytes": 227,
+    "difficulty": "easy",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
+  },
+  {
+    "date": "2026-12-11",
+    "target": 345,
+    "css": "\u0026{outline:9in solid#1D2C3F}*{rotate:45deg;margin:90 140;background:#E3516E;*{margin:-90 50;background:#F5D6B4",
+    "bytes": 109,
+    "difficulty": "medium",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
+  },
+  {
+    "date": "2026-12-12",
+    "target": 346,
+    "css": "\u0026{margin:105 65;outline:9in solid#7E6293;background:#DE817E;*{margin:20 110;color:EBE77E;box-shadow:-5lh 0,5lh 0,0 0 0 5vw",
+    "bytes": 122,
+    "difficulty": "medium",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
+  },
+  {
+    "date": "2026-12-13",
+    "target": 347,
+    "css": "\u0026{--t:radial-gradient(1q,#0000 50vh,#FAF3E3);background:radial-gradient(1q,#E76F51 5vw,#FAF3E3 0 5ch,#0000),var(--t)0 98vh/100%529q,var(--t)0 506px/100%529q#1E3A5F",
+    "bytes": 163,
+    "difficulty": "medium",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
   }
 ]

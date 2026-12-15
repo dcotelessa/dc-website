@@ -6550,5 +6550,14 @@
     "difficulty": "medium",
     "screenshot": "target-1-comparison.png",
     "has_image": true
+  },
+  {
+    "date": "2026-12-15",
+    "target": 349,
+    "css": "*{margin:40 30;background:#668884;border:solid#E3D696;border-width:var(--t,50 0);*{margin:-50 120;--t:0 20;background:radial-gradient(1q,#668884 5vw,#0000),linear-gradient(#668884 5pc,#E3D696 0)0 0/1%35vw",
+    "bytes": 204,
+    "difficulty": "easy",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
   }
 ]

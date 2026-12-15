@@ -6541,5 +6541,14 @@
     "difficulty": "medium",
     "screenshot": "target-1-comparison.png",
     "has_image": true
+  },
+  {
+    "date": "2026-12-14",
+    "target": 348,
+    "css": "*{*{margin:75 125;font:75%/50 a}background:radial-gradient(5lh at 25ch 50vh,#2F434E 5%,#CF6939 0 139%,#F8B140",
+    "bytes": 109,
+    "difficulty": "medium",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
   }
 ]

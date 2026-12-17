@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-16",
-  "target": 350,
-  "css": "\u0026{background:#2F2F2F;color:D9D9D9;margin:30%30;border-top:64q dotted;*{margin:-36 155 6;rotate:45deg;box-shadow:-30vw 82q,82q -30vw,9q 9q",
-  "bytes": 137,
+  "date": "2026-12-17",
+  "target": 351,
+  "css": "\u0026{margin:60 110;border:dotted 5ch#3D405B;background:#F4F1DE;*{margin:30;border-radius:1in;background:#E07A5F",
+  "bytes": 108,
   "difficulty": "medium",
   "screenshot": "target-1-comparison.png",
   "has_image": true

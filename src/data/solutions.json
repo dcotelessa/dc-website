@@ -6559,5 +6559,14 @@
     "difficulty": "easy",
     "screenshot": "target-1-comparison.png",
     "has_image": true
+  },
+  {
+    "date": "2026-12-16",
+    "target": 350,
+    "css": "\u0026{background:#2F2F2F;color:D9D9D9;margin:30%30;border-top:64q dotted;*{margin:-36 155 6;rotate:45deg;box-shadow:-30vw 82q,82q -30vw,9q 9q",
+    "bytes": 137,
+    "difficulty": "medium",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
   }
 ]

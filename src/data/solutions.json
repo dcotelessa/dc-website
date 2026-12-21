@@ -6586,5 +6586,14 @@
     "difficulty": "medium",
     "screenshot": "target-1-comparison.png",
     "has_image": true
+  },
+  {
+    "date": "2026-12-20",
+    "target": 354,
+    "css": "*{background:radial-gradient(1q,#001219 32q,#CA6702)0-32q}\u0026{margin:-94-24;border:9pc solid#E9D8A6;border-radius:174q;*{zoom:3;clip-path:polygon(36%40%,64%40%,77%96%,23%96%",
+    "bytes": 171,
+    "difficulty": "medium",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
   }
 ]

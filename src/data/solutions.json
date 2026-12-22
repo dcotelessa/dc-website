@@ -6604,5 +6604,14 @@
     "difficulty": "medium",
     "screenshot": "target-1-comparison.png",
     "has_image": true
+  },
+  {
+    "date": "2026-12-22",
+    "target": 356,
+    "css": "*{background:#C4B365}*{margin:130-80;width:80;border-radius:1in 1in 0 0;color:355070;box-shadow:70vw -5vw,30vw -5vw;*{margin:0 480;scale:-1",
+    "bytes": 139,
+    "difficulty": "medium",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
   }
 ]

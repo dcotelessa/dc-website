@@ -6613,5 +6613,14 @@
     "difficulty": "medium",
     "screenshot": "target-1-comparison.png",
     "has_image": true
+  },
+  {
+    "date": "2026-12-23",
+    "target": 357,
+    "css": "\u0026{background:#E38F66;*{margin:130 180;border-radius:1in;color:fff;box-shadow:15vw 0 0 32q,0 0 0 32q#E38F66,inset 0 1in#2F2F2F,-15vw 0 0 32q",
+    "bytes": 139,
+    "difficulty": "medium",
+    "screenshot": "target-1-comparison.png",
+    "has_image": true
   }
 ]
